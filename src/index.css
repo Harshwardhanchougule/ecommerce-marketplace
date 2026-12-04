@@ -1,0 +1,4 @@
+html,body,#root{min-width:320px;min-height:100%;margin:0}
+body{min-height:100vh}
+button{font-family:inherit}
+::selection{background:#efe0d7;color:#1c2029}
